@@ -1,0 +1,4 @@
+.env
+leads.db
+*.csv
+__pycache__/
